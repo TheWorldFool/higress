@@ -1,0 +1,51 @@
+{
+  "tested_commit": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+  "signed_commit": "ae1f567f896ade1209596260c70a30bd21232a68",
+  "parent": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "tree": "8d85e0a96f470cbf486fc336a82735d8964eb219",
+  "source_diff_empty": true,
+  "source_files_sha256": {
+    ".github/workflows/build-and-test.yaml": "0a0a878ad2767bd6564915f95b5c9698d7a283a88136d0a1b4e8f8744c401fa8",
+    "changes/helm-gateway-selector.md": "2d9e9366dc610d8403c2b2c9e232f883b49067500a0d7e250d9baaeab0d94e12",
+    "helm/core/README.md": "370c220366ad6f85a32360f8ade457ac78f8cc2e08eeeedd729fe1c40efc907f",
+    "helm/core/templates/_helpers.tpl": "22ba905b32fe26b86ed313313fbe5009ec59d75e4ba52712d051480f5fc2af36",
+    "helm/core/templates/_pod.tpl": "14fa0f61e5f786c7ddb78e6582808d34f7c180415110e755aca5accc84694a4d",
+    "helm/core/templates/controller-deployment.yaml": "1992ceacbbbb54b8ba23c7a5d39a57ec4209ca8cb26857afc16b6082ceb4d5c4",
+    "helm/core/values.yaml": "ee2abd518a2b5d6e6972e32f7d1d24588e33060e4fb271998b94694bb168d454",
+    "helm/higress/README.md": "c56a89093bd9d70515cdd977549bf14caec3b5413fe1e96599f31defbb5ed588",
+    "pkg/ingress/config/gateway_selector_test.go": "9df84d92c8cb6b98b59e1c5f96c98dcafca1e62274e68854106f5e8a4b80205b",
+    "pkg/ingress/config/inference_endpoint_picker_test.go": "0f3d136b9d931dfbc6eedb0a75674680fb000040ba03f6642534ee71c8337fa0",
+    "tools/hack/test_gateway_selector.py": "d474f82a94584df7fc9a106e6d8f30470274ddae816e860944cdb309643af00f"
+  },
+  "archive_sha256": "945090741d1fdeb0d528b85701975da4cadf24ae271ea634b2dff3e40850e615",
+  "platform": "Windows amd64",
+  "python": "3.13.2",
+  "pyyaml": "6.0.3",
+  "checks": [
+    {
+      "command": "helm version --short",
+      "exit": 0,
+      "output": "v3.17.3+ge4da497"
+    },
+    {
+      "command": "python tools/hack/test_gateway_selector.py",
+      "exit": 0,
+      "output": ".\r\n----------------------------------------------------------------------\r\nRan 1 test in 22.066s\r\n\r\nOK"
+    },
+    {
+      "command": "helm lint ./helm/core --kube-version 1.30.0 --strict",
+      "exit": 0,
+      "output": "==> Linting ./helm/core\n\n1 chart(s) linted, 0 chart(s) failed"
+    },
+    {
+      "command": "helm lint ./helm/core --kube-version 1.30.0 --strict --set gateway.kind=DaemonSet --set gateway.labels.higress=false --set gateway.podLabels.higress=custom --set gateway.metrics.enabled=true",
+      "exit": 0,
+      "output": "==> Linting ./helm/core\n\n1 chart(s) linted, 0 chart(s) failed"
+    },
+    {
+      "command": "python -B verification/verify.py",
+      "exit": 0,
+      "output": "PASS  507 files match SHA256SUMS\r\nPASS  64 six-location rows, 24 chart integrations, Linux Python/Helm and Go\r\nPASS  Four fresh installs and one in-place upgrade with matching image digests and Wasm bytes\r\nPASS  Eight legacy migrations and two Pod-label conflicts, with failed upgrades, recovery, recreation and rollback"
+    }
+  ]
+}
