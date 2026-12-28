@@ -1,0 +1,18 @@
+[
+  {
+    "revision": 1,
+    "updated": "2026-12-28T11:35:35.7672822+08:00",
+    "status": "deployed",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Install complete"
+  },
+  {
+    "revision": 2,
+    "updated": "2026-12-28T11:35:48.9610407+08:00",
+    "status": "failed",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Upgrade \"higress\" failed: cannot patch \"higress-gateway\" with kind DaemonSet: DaemonSet.apps \"higress-gateway\" is invalid: spec.selector: Invalid value: v1.LabelSelector{MatchLabels:map[string]string{\"app\":\"higress-gateway\", \"higress\":\"higress-system-higress-gateway\"}, MatchExpressions:[]v1.LabelSelectorRequirement(nil)}: field is immutable"
+  }
+]

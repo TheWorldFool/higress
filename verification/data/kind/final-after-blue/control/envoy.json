@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-28T03:26:39+00:00",
+  "config_dump_sha256": "f7af4f7cd469c73103006e3ce8f6f6ae78520da7ac3fedb22cd1c71b8fb3acc8",
+  "stats_sha256": "ddd7932811c8d114796180a7ea8cb8605d53b51b81a1de6c2293a84e621b1833",
+  "ecds_update_rejected": null,
+  "active": [
+    "0.0.0.0_80"
+  ],
+  "routes_for_host": 2,
+  "cache_filter_active": false,
+  "ecds_filters": 0,
+  "warming": [],
+  "rejected": []
+}

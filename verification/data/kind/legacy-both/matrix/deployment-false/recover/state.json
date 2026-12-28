@@ -1,0 +1,92 @@
+{
+  "utc": "2026-12-28T03:27:14+00:00",
+  "workload": {
+    "name": "higress-gateway",
+    "uid": "e490ff8f-b775-40ce-8685-79c9c9223d8b",
+    "namespace": "higress-system",
+    "kind": "Deployment",
+    "selector": {
+      "matchLabels": {
+        "app": "higress-gateway"
+      }
+    }
+  },
+  "gateway": {
+    "name": "higress-gateway-69dd9dcb6d-dm78c",
+    "uid": "7c530b5c-11e7-4216-a535-7e17b9dfa464",
+    "namespace": "higress-system",
+    "labels": {
+      "app": "higress-gateway",
+      "pod-template-hash": "69dd9dcb6d",
+      "sidecar.istio.io/inject": "false"
+    },
+    "images": [
+      {
+        "name": "higress-gateway",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:21b5979d6c02a1097186fe579e6130878ee57330eed78f294acc3d0e77bee6d0",
+        "ready": true,
+        "restartCount": 0
+      }
+    ]
+  },
+  "service": {
+    "name": "higress-gateway",
+    "uid": "ffe2b86a-038b-4e1b-8056-1166cd036387",
+    "namespace": "higress-system",
+    "selector": {
+      "app": "higress-gateway"
+    },
+    "ports": [
+      {
+        "name": "http2",
+        "port": 80,
+        "protocol": "TCP",
+        "targetPort": 80
+      },
+      {
+        "name": "https",
+        "port": 443,
+        "protocol": "TCP",
+        "targetPort": 443
+      }
+    ],
+    "ready_endpoints": [
+      {
+        "addresses": [
+          "10.244.0.27"
+        ],
+        "pod": "higress-gateway-69dd9dcb6d-dm78c",
+        "pod_uid": "7c530b5c-11e7-4216-a535-7e17b9dfa464"
+      }
+    ]
+  },
+  "controller": {
+    "name": "higress-controller-68669f9f86-zvvq9",
+    "uid": "b3b87e7d-a83b-4518-a598-ba37995de7d6",
+    "namespace": "higress-system",
+    "args": [
+      "--gatewaySelectorKey=higress",
+      "--gatewaySelectorValue=higress-system-higress-gateway"
+    ],
+    "images": [
+      {
+        "name": "discovery",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/pilot:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:121b6624df7acc1ef405d88fd5ca2578086acbe2ee0415ed3831da93c8c8107f",
+        "ready": true,
+        "restartCount": 0
+      },
+      {
+        "name": "higress-core",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/higress:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:7cccc8405faf3fe2d91306ffeab8f55e92746a8514ffe8e8895d88a2e193e32f",
+        "ready": true,
+        "restartCount": 0
+      }
+    ],
+    "selector_value": "higress-system-higress-gateway"
+  },
+  "pod_label": null,
+  "aligned": false
+}

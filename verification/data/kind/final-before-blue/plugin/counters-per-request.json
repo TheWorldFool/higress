@@ -1,0 +1,32 @@
+[
+  {
+    "at": "2026-12-28T03:24:17+00:00",
+    "sample": 1,
+    "ecds_rejections": null,
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:24:18+00:00",
+    "sample": 2,
+    "ecds_rejections": null,
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:24:19+00:00",
+    "sample": 3,
+    "ecds_rejections": null,
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:24:20+00:00",
+    "sample": 4,
+    "ecds_rejections": null,
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:24:21+00:00",
+    "sample": 5,
+    "ecds_rejections": null,
+    "xds_connected": 1
+  }
+]

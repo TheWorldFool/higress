@@ -1,0 +1,30 @@
+[
+  {
+    "name": "infra-backend-v1-f4456dbcf-88hz8",
+    "uid": "19ef8699-4b82-4edd-8dab-6261efaed3b8",
+    "namespace": "higress-conformance-infra",
+    "images": [
+      {
+        "name": "infra-backend-v1",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/echo-server:1.3.0",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:3b63248522e9fec0d7732578f0dd9ebcff2c2d091eb42b3bfe8e00a9513d5678",
+        "ready": true,
+        "restartCount": 0
+      }
+    ]
+  },
+  {
+    "name": "infra-backend-v1-f4456dbcf-nxzwq",
+    "uid": "0549561a-163f-4700-8720-889a8cf9cf18",
+    "namespace": "higress-conformance-infra",
+    "images": [
+      {
+        "name": "infra-backend-v1",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/echo-server:1.3.0",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:3b63248522e9fec0d7732578f0dd9ebcff2c2d091eb42b3bfe8e00a9513d5678",
+        "ready": true,
+        "restartCount": 0
+      }
+    ]
+  }
+]

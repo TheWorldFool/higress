@@ -1,0 +1,38 @@
+{
+  "runner": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+  "binary_sha256": "7bb1eb0f22143d80c2ce66f0ea9c84fd09a6f6481c7e0500870d7f0127e802fa",
+  "build": "GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go test -c -tags=helm_selector -mod=readonly -trimpath -o config.test ./pkg/ingress/config",
+  "tests": {
+    "baseline-focused": {
+      "flags": [
+        "-test.run=^(TestGatewaySelectorFromChart|TestConvertBuiltinInferenceEndpointPicker)$"
+      ],
+      "exit": 1,
+      "expected_result_observed": true,
+      "run_count": 6,
+      "pass_count": 4,
+      "fail_count": 2,
+      "skip_count": 0
+    },
+    "candidate-focused": {
+      "flags": [
+        "-test.run=^(TestGatewaySelectorFromChart|TestConvertBuiltinInferenceEndpointPicker)$"
+      ],
+      "exit": 0,
+      "expected_result_observed": true,
+      "run_count": 6,
+      "pass_count": 6,
+      "fail_count": 0,
+      "skip_count": 0
+    },
+    "candidate-package": {
+      "flags": [],
+      "exit": 0,
+      "expected_result_observed": true,
+      "run_count": 64,
+      "pass_count": 64,
+      "fail_count": 0,
+      "skip_count": 0
+    }
+  }
+}

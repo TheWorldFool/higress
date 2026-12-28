@@ -1,0 +1,96 @@
+{
+  "utc": "2026-12-28T03:27:36+00:00",
+  "workload": {
+    "name": "higress-gateway",
+    "uid": "ae1d5274-e0cc-4467-8a65-9a2e58844f6f",
+    "namespace": "higress-system",
+    "kind": "Deployment",
+    "selector": {
+      "matchLabels": {
+        "app": "higress-gateway",
+        "higress": "false"
+      }
+    }
+  },
+  "gateway": {
+    "name": "higress-gateway-6d5b5b8fc8-h6w9q",
+    "uid": "783bab03-4c64-4be0-8f27-d4c52aae097d",
+    "namespace": "higress-system",
+    "labels": {
+      "app": "higress-gateway",
+      "higress": "false",
+      "pod-template-hash": "6d5b5b8fc8",
+      "sidecar.istio.io/inject": "false"
+    },
+    "images": [
+      {
+        "name": "higress-gateway",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:21b5979d6c02a1097186fe579e6130878ee57330eed78f294acc3d0e77bee6d0",
+        "ready": true,
+        "restartCount": 0
+      }
+    ]
+  },
+  "service": {
+    "name": "higress-gateway",
+    "uid": "ffe2b86a-038b-4e1b-8056-1166cd036387",
+    "namespace": "higress-system",
+    "selector": {
+      "app": "higress-gateway",
+      "higress": "false"
+    },
+    "ports": [
+      {
+        "name": "http2",
+        "port": 80,
+        "protocol": "TCP",
+        "targetPort": 80
+      },
+      {
+        "name": "https",
+        "port": 443,
+        "protocol": "TCP",
+        "targetPort": 443
+      }
+    ],
+    "ready_endpoints": [
+      {
+        "addresses": [
+          "10.244.0.31"
+        ],
+        "pod": "higress-gateway-6d5b5b8fc8-h6w9q",
+        "pod_uid": "783bab03-4c64-4be0-8f27-d4c52aae097d"
+      }
+    ]
+  },
+  "controller": {
+    "name": "higress-controller-555c76d4cc-8z9jl",
+    "uid": "dd5359f9-e17a-43eb-b3ab-0c22fae01aca",
+    "namespace": "higress-system",
+    "args": [
+      "--gatewaySelectorKey=higress",
+      "--gatewaySelectorValue=false"
+    ],
+    "images": [
+      {
+        "name": "discovery",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/pilot:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:121b6624df7acc1ef405d88fd5ca2578086acbe2ee0415ed3831da93c8c8107f",
+        "ready": true,
+        "restartCount": 0
+      },
+      {
+        "name": "higress-core",
+        "image": "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/higress:2.2.8",
+        "imageID": "docker.io/library/import-2026-12-28@sha256:7cccc8405faf3fe2d91306ffeab8f55e92746a8514ffe8e8895d88a2e193e32f",
+        "ready": true,
+        "restartCount": 0
+      }
+    ],
+    "selector_value": "false"
+  },
+  "pod_label": "false",
+  "aligned": true,
+  "mounted_wasm_sha256": "37de705bfb4b750e13883d5eeb59c5cb860f8c8cf837676ffb120175f7fe292f"
+}

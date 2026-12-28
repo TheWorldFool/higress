@@ -1,0 +1,14 @@
+apiVersion: extensions.higress.io/v1alpha1
+kind: WasmPlugin
+metadata:
+  name: cache-control
+  namespace: higress-system
+spec:
+  defaultConfigDisable: true
+  matchRules:
+  - config:
+      expires: 3600
+    configDisable: false
+    ingress:
+    - higress-conformance-infra/wasmplugin-cache-control
+  url: file:///opt/plugins/wasm-go/extensions/cache-control/plugin.wasm

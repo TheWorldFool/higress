@@ -1,0 +1,54 @@
+[
+  {
+    "utc": "2026-12-28T03:36:06+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": 200,
+    "response_headers": {
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "date": "Mon, 28 Dec 2026 03:36:06 GMT",
+      "content-length": "771",
+      "req-cost-time": "1",
+      "req-arrive-time": "1798428966552",
+      "resp-start-time": "1798428966553",
+      "x-envoy-upstream-service-time": "0",
+      "server": "istio-envoy"
+    },
+    "response_body": "{\n \"path\": \"/foo\",\n \"host\": \"foo.com\",\n \"method\": \"GET\",\n \"proto\": \"HTTP/1.1\",\n \"headers\": {\n  \"Accept-Encoding\": [\n   \"identity\"\n  ],\n  \"Req-Start-Time\": [\n   \"1798428966552\"\n  ],\n  \"User-Agent\": [\n   \"BaiduMobaider/1.1.0\"\n  ],\n  \"X-Envoy-Attempt-Count\": [\n   \"1\"\n  ],\n  \"X-Envoy-Decorator-Operation\": [\n   \"infra-backend-v1.higress-conformance-infra.svc.cluster.local:8080/foo\"\n  ],\n  \"X-Envoy-External-Address\": [\n   \"127.0.0.1\"\n  ],\n  \"X-Envoy-Original-Host\": [\n   \"foo.com\"\n  ],\n  \"X-Forwarded-For\": [\n   \"10.244.0.65\"\n  ],\n  \"X-Forwarded-Proto\": [\n   \"http\"\n  ],\n  \"X-Request-Id\": [\n   \"9cdc84ed-8b97-4495-b8ae-013bd792bd66\"\n  ]\n },\n \"namespace\": \"higress-conformance-infra\",\n \"ingress\": \"\",\n \"service\": \"\",\n \"pod\": \"infra-backend-v1-f4456dbcf-zv8xh\",\n \"body\": {}\n}",
+    "backend": true,
+    "cache": null,
+    "response_sha256": "8c663ec59e0591cb96cc2e8fe5b1de7e763e69853a886eee42492337f25448bd"
+  },
+  {
+    "utc": "2026-12-28T03:36:09+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": 200,
+    "response_headers": {
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "date": "Mon, 28 Dec 2026 03:36:09 GMT",
+      "content-length": "771",
+      "req-cost-time": "1",
+      "req-arrive-time": "1798428969063",
+      "resp-start-time": "1798428969065",
+      "x-envoy-upstream-service-time": "1",
+      "expires": "Mon, 28 Dec 2026 04:36:09 GMT",
+      "cache-control": "max-age=3600",
+      "server": "istio-envoy"
+    },
+    "response_body": "{\n \"path\": \"/foo\",\n \"host\": \"foo.com\",\n \"method\": \"GET\",\n \"proto\": \"HTTP/1.1\",\n \"headers\": {\n  \"Accept-Encoding\": [\n   \"identity\"\n  ],\n  \"Req-Start-Time\": [\n   \"1798428969063\"\n  ],\n  \"User-Agent\": [\n   \"BaiduMobaider/1.1.0\"\n  ],\n  \"X-Envoy-Attempt-Count\": [\n   \"1\"\n  ],\n  \"X-Envoy-Decorator-Operation\": [\n   \"infra-backend-v1.higress-conformance-infra.svc.cluster.local:8080/foo\"\n  ],\n  \"X-Envoy-External-Address\": [\n   \"127.0.0.1\"\n  ],\n  \"X-Envoy-Original-Host\": [\n   \"foo.com\"\n  ],\n  \"X-Forwarded-For\": [\n   \"10.244.0.65\"\n  ],\n  \"X-Forwarded-Proto\": [\n   \"http\"\n  ],\n  \"X-Request-Id\": [\n   \"38a1a92a-9089-48b3-aefe-b59d7a61c886\"\n  ]\n },\n \"namespace\": \"higress-conformance-infra\",\n \"ingress\": \"\",\n \"service\": \"\",\n \"pod\": \"infra-backend-v1-f4456dbcf-gjmbz\",\n \"body\": {}\n}",
+    "backend": true,
+    "cache": "max-age=3600",
+    "response_sha256": "61e77ca53b0a63c4230fe0d885fbe1518433b779fc47a295944fd03e86977fea"
+  }
+]

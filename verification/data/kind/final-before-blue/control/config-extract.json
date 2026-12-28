@@ -1,0 +1,15 @@
+{
+  "types": [
+    "BootstrapConfigDump",
+    "ClustersConfigDump",
+    "ListenersConfigDump",
+    "ScopedRoutesConfigDump",
+    "RoutesConfigDump",
+    "SecretsConfigDump"
+  ],
+  "active": [],
+  "warming": [],
+  "rejected": [],
+  "routes": [],
+  "ecds": []
+}

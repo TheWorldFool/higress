@@ -1,0 +1,9 @@
+{
+  "action": "install",
+  "revision": 1,
+  "status": "deployed",
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "values": "deployment-false.yaml",
+  "sha256": "75678a22b778816b08ecb1bb029863b0d5fb2402839d32b5c1988dfba535de88",
+  "time": "2026-12-28T03:26:44+00:00"
+}

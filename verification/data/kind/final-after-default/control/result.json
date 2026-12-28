@@ -1,0 +1,31 @@
+{
+  "time": "2026-12-28T03:28:36+00:00",
+  "convergence_window_s": 120,
+  "elapsed_s": 0.07,
+  "attempts": 1,
+  "expected_success": true,
+  "checks": 1,
+  "passed": 1,
+  "all_passed": true,
+  "statuses": [
+    200
+  ],
+  "cache_controls": [
+    null
+  ],
+  "backend_hits": 1,
+  "envoy": {
+    "at": "2026-12-28T03:28:35+00:00",
+    "config_dump_sha256": "0567574256095c74f8edf06285fb79a90d202d952b045683bf5a55ad6d987d89",
+    "stats_sha256": "1784d439f36d33823dbe564a29f0c75c37876fc29d72b5b7ca373e1379e2effc",
+    "ecds_update_rejected": null,
+    "active": [
+      "0.0.0.0_80"
+    ],
+    "routes_for_host": 2,
+    "cache_filter_active": false,
+    "ecds_filters": 0,
+    "warming": [],
+    "rejected": []
+  }
+}

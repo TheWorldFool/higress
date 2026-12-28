@@ -1,0 +1,18 @@
+{
+  "cluster.outbound|15012||higress-controller.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|15014||higress-controller.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|443||higress-controller.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|443||higress-gateway.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|443||kubernetes.default.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|53||kube-dns.kube-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|8080||infra-backend-v1.higress-conformance-infra.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|80||higress-gateway.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|8888||higress-controller.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|8889||higress-controller.higress-system.svc.cluster.local.update_rejected": 0,
+  "cluster.outbound|9153||kube-dns.kube-system.svc.cluster.local.update_rejected": 0,
+  "cluster_manager.cds.update_rejected": 0,
+  "control_plane.connected_state": 1,
+  "http.outbound_0.0.0.0_80.rds.higress-rds-80.foo.com.update_rejected": 0,
+  "http.outbound_0.0.0.0_80.scoped_rds.scoped-route.update_rejected": 0,
+  "listener_manager.lds.update_rejected": 0
+}

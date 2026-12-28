@@ -1,0 +1,41 @@
+{
+  "time": "2026-12-28T03:25:04+00:00",
+  "convergence_window_s": 120,
+  "elapsed_s": 33.53,
+  "attempts": 12,
+  "expected_success": true,
+  "checks": 5,
+  "passed": 5,
+  "all_passed": true,
+  "statuses": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "cache_controls": [
+    "max-age=3600",
+    "max-age=3600",
+    "max-age=3600",
+    "max-age=3600",
+    "max-age=3600"
+  ],
+  "backend_hits": 5,
+  "envoy": {
+    "at": "2026-12-28T03:25:04+00:00",
+    "config_dump_sha256": "b2af30875f4af18516695760ddf25a5c0634d0b511f2187bfecd0c0b0a2ac34e",
+    "stats_sha256": "c06f0db8ec5f5dfafed6b986d33e3dfc4f269b6c555cfc42419f31bf39568217",
+    "ecds_update_rejected": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "active": [
+      "0.0.0.0_80"
+    ],
+    "routes_for_host": 2,
+    "cache_filter_active": true,
+    "ecds_filters": 1,
+    "warming": [],
+    "rejected": []
+  }
+}

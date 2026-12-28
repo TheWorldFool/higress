@@ -1,0 +1,266 @@
+[
+  {
+    "utc": "2026-12-28T03:20:13+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:20:18+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:20:23+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "ConnectionAbortedError [WinError 10053] 你的主机中的软件中止了一个已建立的连接。"
+  },
+  {
+    "utc": "2026-12-28T03:20:29+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:20:34+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "ConnectionAbortedError [WinError 10053] 你的主机中的软件中止了一个已建立的连接。"
+  },
+  {
+    "utc": "2026-12-28T03:20:39+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:20:44+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:20:50+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "ConnectionAbortedError [WinError 10053] 你的主机中的软件中止了一个已建立的连接。"
+  },
+  {
+    "utc": "2026-12-28T03:20:55+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:00+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:05+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:10+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:16+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:21+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:26+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:31+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:37+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:42+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:47+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:52+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:21:58+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:22:03+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:22:08+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:22:13+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  }
+]

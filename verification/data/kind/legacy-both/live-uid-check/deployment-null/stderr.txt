@@ -1,0 +1,1 @@
+STOP: Cannot verify workload UID, ownership or selector

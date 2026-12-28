@@ -1,0 +1,9 @@
+{
+  "action": "install",
+  "revision": 1,
+  "status": "deployed",
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "values": "daemonset-zero.yaml",
+  "sha256": "360e5a814c42838bfa22e76076972e6b33de69555e77cd102393461e8b90f288",
+  "time": "2026-12-28T03:31:07+00:00"
+}

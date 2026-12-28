@@ -1,0 +1,16 @@
+{
+  "workload_uid": "89fa386c-bb04-42f1-91e2-0b545e0a3409",
+  "selector": {
+    "matchLabels": {
+      "app": "higress-gateway"
+    }
+  },
+  "service_uid": "8245cd1d-38be-4046-999c-171ea48b4f12",
+  "service_selector": {
+    "app": "higress-gateway",
+    "higress": "false"
+  },
+  "service_already_changed": true,
+  "ready_pod_uids": [],
+  "exit": 1
+}

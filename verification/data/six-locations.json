@@ -1,0 +1,3197 @@
+{
+  "baseline": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "head": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+  "clean": true,
+  "candidate_templates": {
+    "controller-deployment.yaml": "1992ceacbbbb54b8ba23c7a5d39a57ec4209ca8cb26857afc16b6082ceb4d5c4",
+    "_helpers.tpl": "22ba905b32fe26b86ed313313fbe5009ec59d75e4ba52712d051480f5fc2af36",
+    "_pod.tpl": "14fa0f61e5f786c7ddb78e6582808d34f7c180415110e755aca5accc84694a4d"
+  },
+  "helm": "v3.17.3+ge4da497",
+  "candidateCount": 64,
+  "baselineCount": 20,
+  "rows": [
+    {
+      "kind": "Deployment",
+      "case": "default",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "blue",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "ace5e8e20c951cc4a95a708552733326b9aafad6d66701ca76a8f3270d6ff12f",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "7899205c063ac673e3489359ad1c28178be14926dfb6639e872502b821926254",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "edge",
+      "expected": "higress-system-edge",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "93166441961a77ee7a84727a6582b6aa31cdfb8bd508213bc90ca756707b7478",
+        "ok": true
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "93166441961a77ee7a84727a6582b6aa31cdfb8bd508213bc90ca756707b7478",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "edge/blue",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "90f4a385f6331aac5f2cbb5d7da646a81f6da1fcf28ffaa3f8c76feccc79f1ce",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "5bea4358be8655149ea937bc63e5a727248f92a4534604695e177b13ad52dbc3",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "edge/empty",
+      "expected": "higress-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": ""
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "93166441961a77ee7a84727a6582b6aa31cdfb8bd508213bc90ca756707b7478",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "edge/null",
+      "expected": "higress-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": null
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "93166441961a77ee7a84727a6582b6aa31cdfb8bd508213bc90ca756707b7478",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-empty",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress="
+        ],
+        "values": {},
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bc48562f11525a35ade2c952d4b099e18383ed30463c7ff10ca12d1c78180cb3",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress="
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-null",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bc48562f11525a35ade2c952d4b099e18383ed30463c7ff10ca12d1c78180cb3",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "other-ns",
+      "expected": "edge-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "edge-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "edge-system-edge",
+          "workload": "edge-system-edge",
+          "service": "edge-system-edge",
+          "envoyFilter": "edge-system-edge",
+          "podMonitor": "edge-system-edge",
+          "controller": "edge-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "79a948c04e67fd30eb55e18c5a7ea0d951b62e46f44ba5d9fbc21803e97991e1",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "pod-conflict",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            },
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [
+          {
+            "key": "higress",
+            "line": 751,
+            "count": 2
+          }
+        ],
+        "pod_extra": "infra",
+        "semantic_sha256": "aef133ab24bf3581b1251db90969827b140abd81940605b7afd614ba737af0a8",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            },
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": "infra",
+        "semantic_sha256": "f82b57b8ecc9ba859ff78e8d7bdc82980247c099f3b3eb4bbcc503989f851196",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "pod-only",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": "infra",
+        "semantic_sha256": "eed43fb9a7aa0d82d5c7ff643bdc6ca19ee337eedf983ef01a02c67601952f55",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-null",
+      "expected": "null",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "null",
+          "workload": "null",
+          "service": "null",
+          "envoyFilter": "null",
+          "podMonitor": "null",
+          "controller": "null"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "0c35447bfe0144bd4621ebb1653de19ee0152a0fa2dc55f6d63bb904cf062099",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-false",
+      "expected": "false",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=false"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "fff3ca88022bf726a537bfcff74cf176ad15d3cecd229f0a8283299909b8653e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-0",
+      "expected": "0",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=0"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "f31371c4ef0910ff680491ce5088b8ef9e9f686d954e0fac9b52dad4d50f9961",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-001",
+      "expected": "001",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=001"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "001",
+          "workload": "001",
+          "service": "001",
+          "envoyFilter": "001",
+          "podMonitor": "001",
+          "controller": "001"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "ed8fcac0c46c29e62a12134c6f282e00d0c3e1db0878e072d78a97e2495d10a4",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-true",
+      "expected": "true",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "true",
+          "workload": "true",
+          "service": "true",
+          "envoyFilter": "true",
+          "podMonitor": "true",
+          "controller": "true"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "5e9890bdba7f9c3673d7a1a14246ed9624a81b85c7a53e9227f9d2ccb06a1eeb",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-yes",
+      "expected": "yes",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=yes"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "yes",
+          "workload": "yes",
+          "service": "yes",
+          "envoyFilter": "yes",
+          "podMonitor": "yes",
+          "controller": "yes"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "99ff33f718fec31b9f6495017c5dea8e4d4f287503e7cae12ea6fdcbdfb39e3b",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-no",
+      "expected": "no",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=no"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "no",
+          "workload": "no",
+          "service": "no",
+          "envoyFilter": "no",
+          "podMonitor": "no",
+          "controller": "no"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "b322d233ca6a99c244bd1d460912474ed39ad032139c8b3d8c283faffb760300",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-00",
+      "expected": "00",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=00"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "00",
+          "workload": "00",
+          "service": "00",
+          "envoyFilter": "00",
+          "podMonitor": "00",
+          "controller": "00"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "78300140c8faaa759710c1d26681daae7522013917fb6d08ebe2682049f0aaf4",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "cli-string-v1.2-3_A",
+      "expected": "v1.2-3_A",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=v1.2-3_A"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "v1.2-3_A",
+          "workload": "v1.2-3_A",
+          "service": "v1.2-3_A",
+          "envoyFilter": "v1.2-3_A",
+          "podMonitor": "v1.2-3_A",
+          "controller": "v1.2-3_A"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "6e1fd0858b6a85a2cba79f807c0ed30e1a334d5a3918645cfd38b3b426d2d7c1",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-0",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": null
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-1",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": ""
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bd558a87b3bcf8b4e086aa5de2d4461a25b128d6639344ca791eca7244bcb244",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-2",
+      "expected": "0",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 0
+            }
+          }
+        },
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bc48562f11525a35ade2c952d4b099e18383ed30463c7ff10ca12d1c78180cb3",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 0
+            }
+          }
+        },
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "f31371c4ef0910ff680491ce5088b8ef9e9f686d954e0fac9b52dad4d50f9961",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-3",
+      "expected": "false",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": false
+            }
+          }
+        },
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "bc48562f11525a35ade2c952d4b099e18383ed30463c7ff10ca12d1c78180cb3",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": false
+            }
+          }
+        },
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "fff3ca88022bf726a537bfcff74cf176ad15d3cecd229f0a8283299909b8653e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-4",
+      "expected": "123",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 123
+            }
+          }
+        },
+        "actual": {
+          "pod": "123",
+          "workload": "123",
+          "service": "123",
+          "envoyFilter": "123",
+          "podMonitor": "123",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "7fa095333a0974e65257f6739eee43302c8fa430a8fafe1aa4050e7c8503acec",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 123
+            }
+          }
+        },
+        "actual": {
+          "pod": "123",
+          "workload": "123",
+          "service": "123",
+          "envoyFilter": "123",
+          "podMonitor": "123",
+          "controller": "123"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "6961c2602edaa5ddc496b24b08c6451101c57dc388da4c239ecbf8a91fd5d426",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-5",
+      "expected": "true",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": true
+            }
+          }
+        },
+        "actual": {
+          "pod": "true",
+          "workload": "true",
+          "service": "true",
+          "envoyFilter": "true",
+          "podMonitor": "true",
+          "controller": "true"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "5e9890bdba7f9c3673d7a1a14246ed9624a81b85c7a53e9227f9d2ccb06a1eeb",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-6",
+      "expected": "null",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "null"
+            }
+          }
+        },
+        "actual": {
+          "pod": "null",
+          "workload": "null",
+          "service": "null",
+          "envoyFilter": "null",
+          "podMonitor": "null",
+          "controller": "null"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "0c35447bfe0144bd4621ebb1653de19ee0152a0fa2dc55f6d63bb904cf062099",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-7",
+      "expected": "false",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "false"
+            }
+          }
+        },
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "fff3ca88022bf726a537bfcff74cf176ad15d3cecd229f0a8283299909b8653e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-8",
+      "expected": "0",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "0"
+            }
+          }
+        },
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "f31371c4ef0910ff680491ce5088b8ef9e9f686d954e0fac9b52dad4d50f9961",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-9",
+      "expected": "001",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "001"
+            }
+          }
+        },
+        "actual": {
+          "pod": "001",
+          "workload": "001",
+          "service": "001",
+          "envoyFilter": "001",
+          "podMonitor": "001",
+          "controller": "001"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "ed8fcac0c46c29e62a12134c6f282e00d0c3e1db0878e072d78a97e2495d10a4",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-10",
+      "expected": "yes",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "yes"
+            }
+          }
+        },
+        "actual": {
+          "pod": "yes",
+          "workload": "yes",
+          "service": "yes",
+          "envoyFilter": "yes",
+          "podMonitor": "yes",
+          "controller": "yes"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "99ff33f718fec31b9f6495017c5dea8e4d4f287503e7cae12ea6fdcbdfb39e3b",
+        "ok": true
+      }
+    },
+    {
+      "kind": "Deployment",
+      "case": "yaml-11",
+      "expected": "00",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=Deployment",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "00"
+            }
+          }
+        },
+        "actual": {
+          "pod": "00",
+          "workload": "00",
+          "service": "00",
+          "envoyFilter": "00",
+          "podMonitor": "00",
+          "controller": "00"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "78300140c8faaa759710c1d26681daae7522013917fb6d08ebe2682049f0aaf4",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "default",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "blue",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "6cf24eac12571240dde0fee267c7285c9a68656469ceb47553d78e4a492f474d",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "0323f5aa0eace07b0186d4c39945569ad3c389a5c18e3b2d25b06864329d1bbe",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "edge",
+      "expected": "higress-system-edge",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "aa2797aa0fa14d445363817e971f83b2d0f6313466dcb2bd19347eb5095385c3",
+        "ok": true
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "aa2797aa0fa14d445363817e971f83b2d0f6313466dcb2bd19347eb5095385c3",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "edge/blue",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "5d3542cbe81b1376dd1afcfce4cbe76db1b1ffd85ff233005f375d2c45661867",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": "blue"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "717c0e1b1159976f0e5432c491fb73048d33374c7b2e7079733703f761fe4e44",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "edge/empty",
+      "expected": "higress-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": ""
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "aa2797aa0fa14d445363817e971f83b2d0f6313466dcb2bd19347eb5095385c3",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "edge/null",
+      "expected": "higress-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge",
+            "labels": {
+              "higress": null
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-edge",
+          "workload": "higress-system-edge",
+          "service": "higress-system-edge",
+          "envoyFilter": "higress-system-edge",
+          "podMonitor": "higress-system-edge",
+          "controller": "higress-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "aa2797aa0fa14d445363817e971f83b2d0f6313466dcb2bd19347eb5095385c3",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-empty",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress="
+        ],
+        "values": {},
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "175b2a179e2f1c22a2e6c7adfc884502974dca13dd069ab77c31c4636e43257a",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress="
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-null",
+      "expected": "higress-system-higress-gateway",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "175b2a179e2f1c22a2e6c7adfc884502974dca13dd069ab77c31c4636e43257a",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "other-ns",
+      "expected": "edge-system-edge",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "edge-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "name": "edge"
+          }
+        },
+        "actual": {
+          "pod": "edge-system-edge",
+          "workload": "edge-system-edge",
+          "service": "edge-system-edge",
+          "envoyFilter": "edge-system-edge",
+          "podMonitor": "edge-system-edge",
+          "controller": "edge-system-edge"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "b2f95214330ea32f32a7e431293840809b738b8921c68708e17ee888baefca2f",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "pod-conflict",
+      "expected": "blue",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            },
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [
+          {
+            "key": "higress",
+            "line": 476,
+            "count": 2
+          }
+        ],
+        "pod_extra": "infra",
+        "semantic_sha256": "7aeccb3cd40c5fa7c77a2790409a904b22751db7bad9dccab7d6fc85a418bfe9",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "blue"
+            },
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "blue",
+          "workload": "blue",
+          "service": "blue",
+          "envoyFilter": "blue",
+          "podMonitor": "blue",
+          "controller": "blue"
+        },
+        "duplicates": [],
+        "pod_extra": "infra",
+        "semantic_sha256": "fd0ce2a43d245d58417ae0f08e63642ac179885c47197dec87fec49cdb4a64d8",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "pod-only",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "podLabels": {
+              "higress": "other",
+              "team": "infra"
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": "infra",
+        "semantic_sha256": "0e1a3251cfacfe8e219149854c074c4bc672bd0388ac43f3257f8bf1a510a38f",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-null",
+      "expected": "null",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=null"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "null",
+          "workload": "null",
+          "service": "null",
+          "envoyFilter": "null",
+          "podMonitor": "null",
+          "controller": "null"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "4161aaa8c43652b415b1bdd6ea92ed3963f880e30596f1432677f40f8c01b08f",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-false",
+      "expected": "false",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=false"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "37ed95a1506be5d61d7934701e74bc55d063fb94228a8e250bcd217774a87c88",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-0",
+      "expected": "0",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=0"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "580e156fd19350e311afac38142e4811f15553b19d6cb09d8abda373e170936e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-001",
+      "expected": "001",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=001"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "001",
+          "workload": "001",
+          "service": "001",
+          "envoyFilter": "001",
+          "podMonitor": "001",
+          "controller": "001"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "c6cedc4f18db9fe53a3fb56f4f80d76ea38569ead837c243061167ca276a8314",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-true",
+      "expected": "true",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=true"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "true",
+          "workload": "true",
+          "service": "true",
+          "envoyFilter": "true",
+          "podMonitor": "true",
+          "controller": "true"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "b7332461a6a6be2ad2cb8776515deadb8e284bc4b521e60e60a32019a44c660c",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-yes",
+      "expected": "yes",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=yes"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "yes",
+          "workload": "yes",
+          "service": "yes",
+          "envoyFilter": "yes",
+          "podMonitor": "yes",
+          "controller": "yes"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "44aba3a09bbf6dacad14031d86d290d9134558e562f466eeed13b198c37c07fd",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-no",
+      "expected": "no",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=no"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "no",
+          "workload": "no",
+          "service": "no",
+          "envoyFilter": "no",
+          "podMonitor": "no",
+          "controller": "no"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "ba5403f5a7dfdaf8946a2bb939c3fe4024b35d1d846e9145e5bf665316b2727e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-00",
+      "expected": "00",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=00"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "00",
+          "workload": "00",
+          "service": "00",
+          "envoyFilter": "00",
+          "podMonitor": "00",
+          "controller": "00"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "6070b1ebf84b70a51536d81a5c431559816bd71caea7c2f447550182b5b2a1de",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "cli-string-v1.2-3_A",
+      "expected": "v1.2-3_A",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "--set-string",
+          "gateway.labels.higress=v1.2-3_A"
+        ],
+        "values": {},
+        "actual": {
+          "pod": "v1.2-3_A",
+          "workload": "v1.2-3_A",
+          "service": "v1.2-3_A",
+          "envoyFilter": "v1.2-3_A",
+          "podMonitor": "v1.2-3_A",
+          "controller": "v1.2-3_A"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "e5a06aa0821672dc4719a84de623b42f3bbd695295d2c1bdadb64339094030c3",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-0",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": null
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-1",
+      "expected": "higress-system-higress-gateway",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": ""
+            }
+          }
+        },
+        "actual": {
+          "pod": "higress-system-higress-gateway",
+          "workload": "higress-system-higress-gateway",
+          "service": "higress-system-higress-gateway",
+          "envoyFilter": "higress-system-higress-gateway",
+          "podMonitor": "higress-system-higress-gateway",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a887b848362430b09e4f7dabc5a63a703dfbb0ff33ee01f5b5732f31ae9b39c6",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-2",
+      "expected": "0",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 0
+            }
+          }
+        },
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "175b2a179e2f1c22a2e6c7adfc884502974dca13dd069ab77c31c4636e43257a",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 0
+            }
+          }
+        },
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "580e156fd19350e311afac38142e4811f15553b19d6cb09d8abda373e170936e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-3",
+      "expected": "false",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": false
+            }
+          }
+        },
+        "actual": {
+          "pod": null,
+          "workload": null,
+          "service": null,
+          "envoyFilter": null,
+          "podMonitor": null,
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "175b2a179e2f1c22a2e6c7adfc884502974dca13dd069ab77c31c4636e43257a",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": false
+            }
+          }
+        },
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "37ed95a1506be5d61d7934701e74bc55d063fb94228a8e250bcd217774a87c88",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-4",
+      "expected": "123",
+      "baseline": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 123
+            }
+          }
+        },
+        "actual": {
+          "pod": "123",
+          "workload": "123",
+          "service": "123",
+          "envoyFilter": "123",
+          "podMonitor": "123",
+          "controller": "higress-system-higress-gateway"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "9f86bbb9a34604b53f3452a856b9e5120e87034ec0823db78b92d982b78faa74",
+        "ok": false
+      },
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": 123
+            }
+          }
+        },
+        "actual": {
+          "pod": "123",
+          "workload": "123",
+          "service": "123",
+          "envoyFilter": "123",
+          "podMonitor": "123",
+          "controller": "123"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "a0021ae8ee881bd4dd9497de7a03a3cf7cba1158232c3ebebb3babfd39b290c1",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-5",
+      "expected": "true",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": true
+            }
+          }
+        },
+        "actual": {
+          "pod": "true",
+          "workload": "true",
+          "service": "true",
+          "envoyFilter": "true",
+          "podMonitor": "true",
+          "controller": "true"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "b7332461a6a6be2ad2cb8776515deadb8e284bc4b521e60e60a32019a44c660c",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-6",
+      "expected": "null",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "null"
+            }
+          }
+        },
+        "actual": {
+          "pod": "null",
+          "workload": "null",
+          "service": "null",
+          "envoyFilter": "null",
+          "podMonitor": "null",
+          "controller": "null"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "4161aaa8c43652b415b1bdd6ea92ed3963f880e30596f1432677f40f8c01b08f",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-7",
+      "expected": "false",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "false"
+            }
+          }
+        },
+        "actual": {
+          "pod": "false",
+          "workload": "false",
+          "service": "false",
+          "envoyFilter": "false",
+          "podMonitor": "false",
+          "controller": "false"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "37ed95a1506be5d61d7934701e74bc55d063fb94228a8e250bcd217774a87c88",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-8",
+      "expected": "0",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "0"
+            }
+          }
+        },
+        "actual": {
+          "pod": "0",
+          "workload": "0",
+          "service": "0",
+          "envoyFilter": "0",
+          "podMonitor": "0",
+          "controller": "0"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "580e156fd19350e311afac38142e4811f15553b19d6cb09d8abda373e170936e",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-9",
+      "expected": "001",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "001"
+            }
+          }
+        },
+        "actual": {
+          "pod": "001",
+          "workload": "001",
+          "service": "001",
+          "envoyFilter": "001",
+          "podMonitor": "001",
+          "controller": "001"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "c6cedc4f18db9fe53a3fb56f4f80d76ea38569ead837c243061167ca276a8314",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-10",
+      "expected": "yes",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "yes"
+            }
+          }
+        },
+        "actual": {
+          "pod": "yes",
+          "workload": "yes",
+          "service": "yes",
+          "envoyFilter": "yes",
+          "podMonitor": "yes",
+          "controller": "yes"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "44aba3a09bbf6dacad14031d86d290d9134558e562f466eeed13b198c37c07fd",
+        "ok": true
+      }
+    },
+    {
+      "kind": "DaemonSet",
+      "case": "yaml-11",
+      "expected": "00",
+      "candidate": {
+        "args": [
+          "template",
+          "demo",
+          "./helm/core",
+          "-n",
+          "higress-system",
+          "--kube-version",
+          "1.30.0",
+          "--set",
+          "gateway.kind=DaemonSet",
+          "--set",
+          "gateway.metrics.enabled=true",
+          "-f",
+          "-"
+        ],
+        "values": {
+          "gateway": {
+            "labels": {
+              "higress": "00"
+            }
+          }
+        },
+        "actual": {
+          "pod": "00",
+          "workload": "00",
+          "service": "00",
+          "envoyFilter": "00",
+          "podMonitor": "00",
+          "controller": "00"
+        },
+        "duplicates": [],
+        "pod_extra": null,
+        "semantic_sha256": "6070b1ebf84b70a51536d81a5c431559816bd71caea7c2f447550182b5b2a1de",
+        "ok": true
+      }
+    }
+  ]
+}

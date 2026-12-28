@@ -1,0 +1,13 @@
+=== RUN   TestGatewaySelectorFromChart
+=== RUN   TestGatewaySelectorFromChart/default
+=== RUN   TestGatewaySelectorFromChart/blue
+--- PASS: TestGatewaySelectorFromChart (1.34s)
+    --- PASS: TestGatewaySelectorFromChart/default (0.71s)
+    --- PASS: TestGatewaySelectorFromChart/blue (0.63s)
+=== RUN   TestConvertBuiltinInferenceEndpointPicker
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/app
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/higress
+--- PASS: TestConvertBuiltinInferenceEndpointPicker (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/app (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/higress (0.00s)
+PASS

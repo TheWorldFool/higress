@@ -1,0 +1,6 @@
+2026-12-28T03:30:14.607860889Z 2026-12-28T03:30:14.607701Z	info	FLAG: --gatewaySelectorKey="higress"
+2026-12-28T03:30:14.607862218Z 2026-12-28T03:30:14.607702Z	info	FLAG: --gatewaySelectorValue="higress-system-higress-gateway"
+2026-12-28T03:30:15.893392020Z 2026-12-28T03:30:15.893275Z	info	ads	ADS: new connection for node:higress-controller-68669f9f86-xt4wl.higress-system-1
+2026-12-28T03:30:23.037953597Z 2026-12-28T03:30:23.037754Z	info	ingress	ingress: higress-conformance-infra/wasmplugin-cache-control, event: update
+2026-12-28T03:30:23.138581204Z 2026-12-28T03:30:23.138315Z	info	ads	Push debounce stable[1] 4 for config Gateway/higress-conformance-infra/wasmplugin-cache-control-gateway and 3 more configs: 100.378955ms since last change, 100.385879ms since last push, full=true
+2026-12-28T03:30:24.836276720Z 2026-12-28T03:30:24.836045Z	info	ads	Push debounce stable[2] 1 for config WasmPlugin/higress-system/cache-control-wasmplugin: 100.328466ms since last change, 100.328399ms since last push, full=true

@@ -1,0 +1,63 @@
+Starting 2026-12-28T03:31:54+00:00 61227
+Forwarding from 127.0.0.1:61227 -> 80
+Handling connection for 61227
+E1228 11:31:54.472718   10056 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61227 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:31:56+00:00 61237
+Forwarding from 127.0.0.1:61237 -> 80
+Handling connection for 61237
+E1228 11:31:57.125113   37748 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61237 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:31:59+00:00 61242
+Forwarding from 127.0.0.1:61242 -> 80
+Handling connection for 61242
+E1228 11:31:59.873174   27236 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61242 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:02+00:00 61247
+Forwarding from 127.0.0.1:61247 -> 80
+Handling connection for 61247
+E1228 11:32:02.634527   26128 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61247 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:05+00:00 61258
+Forwarding from 127.0.0.1:61258 -> 80
+Handling connection for 61258
+E1228 11:32:05.389402   17964 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61258 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:07+00:00 61265
+Forwarding from 127.0.0.1:61265 -> 80
+Handling connection for 61265
+E1228 11:32:08.133440   21960 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61265 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:10+00:00 61275
+Forwarding from 127.0.0.1:61275 -> 80
+Handling connection for 61275
+E1228 11:32:10.894002   33228 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61275 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:13+00:00 61282
+Forwarding from 127.0.0.1:61282 -> 80
+Handling connection for 61282
+E1228 11:32:13.642449   16484 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61282 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:16+00:00 61292
+Forwarding from 127.0.0.1:61292 -> 80
+Handling connection for 61292
+E1228 11:32:16.389534   26976 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 61292 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:18+00:00 13428
+Forwarding from 127.0.0.1:13428 -> 80
+Handling connection for 13428
+E1228 11:32:19.138379   39604 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 13428 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:21+00:00 13433
+Forwarding from 127.0.0.1:13433 -> 80
+Handling connection for 13433
+E1228 11:32:21.925051    3480 portforward.go:522] "Unhandled Error" err="an error occurred forwarding 13433 -> 80: error forwarding port 80 to pod dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82, uid : failed to execute portforward in network namespace \"/var/run/netns/cni-015c1cff-07d4-a1b7-87e5-52af18e7f5f4\": failed to connect to localhost:80 inside namespace \"dc40435a4895ee14aec89c0858f8d8c6f4bef07461931b5444f4d296dab87d82\", IPv4: dial tcp4 127.0.0.1:80: connect: connection refused IPv6 dial tcp6 [::1]:80: connect: connection refused "
+error: lost connection to pod
+Starting 2026-12-28T03:32:24+00:00 13443
+Forwarding from 127.0.0.1:13443 -> 80
+Handling connection for 13443
+Handling connection for 13443
+Handling connection for 13443
+Handling connection for 13443
+Handling connection for 13443
+Handling connection for 13443

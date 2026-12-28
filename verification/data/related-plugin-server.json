@@ -1,0 +1,17 @@
+{
+  "repository": "plugin-server",
+  "query": "main",
+  "commit": "7027f244dfb55e18328907a0f1f51ed7fd74857a",
+  "archive_sha256": "26102ffee3d49fdffe604f56d74b0c672131a8d8a8cc1ea64ba586f2c8aaec23",
+  "source": "https://codeload.github.com/higress-group/plugin-server/tar.gz/7027f244dfb55e18328907a0f1f51ed7fd74857a",
+  "files_checked": 9,
+  "selector_matches": [],
+  "gateway_matches": [],
+  "other_samples": [
+    {
+      "file": "deploy/higress-plugin-server.yaml",
+      "line": 9,
+      "source": "matchLabels:"
+    }
+  ]
+}

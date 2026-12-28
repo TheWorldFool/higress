@@ -1,0 +1,2 @@
+2026-12-28T03:20:09.853520338Z 2026-12-28T03:20:09.853373Z	info	xdsproxy	connected to delta upstream XDS server: higress-controller.higress-system.svc:15012	id=1
+2026-12-28T03:24:57.734650103Z 2026-12-28T03:24:57.734050Z	info	xdsproxy	connected to delta upstream XDS server: higress-controller.higress-system.svc:15012	id=2

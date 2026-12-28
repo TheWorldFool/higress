@@ -1,0 +1,88 @@
+{
+  "repository": "higress-console",
+  "query": "2.2.8",
+  "commit": "96ff6976f0b16d99c84879efcadb53298c3026da",
+  "archive_sha256": "76ff775babcbd77901f9abdf2658399b73d7bdcb8eb89bbe70d0ea73b7b4367d",
+  "source": "https://codeload.github.com/higress-group/higress-console/tar.gz/96ff6976f0b16d99c84879efcadb53298c3026da",
+  "files_checked": 523,
+  "selector_matches": [],
+  "gateway_matches": [
+    {
+      "file": "backend/console/src/main/java/com/alibaba/higress/console/service/SystemServiceImpl.java",
+      "line": 76,
+      "source": "private static final String DEFAULT_TLS_CERTIFICATE_HOST = \"higress-gateway\";"
+    },
+    {
+      "file": "frontend/src/pages/ai/route.tsx",
+      "line": 313,
+      "source": "let command = `curl -sv http://<higress-gateway-ip>/v1/chat/completions \\\\"
+    },
+    {
+      "file": "frontend/src/pages/mcp/detail.tsx",
+      "line": 31,
+      "source": "const [apiGatewayUrl, setApiGatewayUrl] = useState('http://<higress-gateway-ip>');"
+    },
+    {
+      "file": "frontend/src/pages/mcp/detail.tsx",
+      "line": 70,
+      "source": "setApiGatewayUrl('http://<higress-gateway-ip>');"
+    },
+    {
+      "file": "frontend/src/pages/mcp/detail.tsx",
+      "line": 267,
+      "source": "{`${apiGatewayUrl || 'http://<higress-gateway-ip>'}/mcp-servers/${name}/sse`}"
+    },
+    {
+      "file": "frontend/src/pages/mcp/detail.tsx",
+      "line": 270,
+      "source": "{`${apiGatewayUrl || 'http://<higress-gateway-ip>'}/mcp-servers/${name}`}"
+    },
+    {
+      "file": "frontend/src/pages/mcp/detail.tsx",
+      "line": 415,
+      "source": "{apiGatewayUrl !== 'http://<higress-gateway-ip>' && ("
+    },
+    {
+      "file": "helm/templates/prometheus.yaml",
+      "line": 58,
+      "source": "regex: higress-gateway"
+    }
+  ],
+  "other_samples": [
+    {
+      "file": "helm/templates/certmanager.yaml",
+      "line": 872,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/certmanager.yaml",
+      "line": 929,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/certmanager.yaml",
+      "line": 993,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/deployment.yaml",
+      "line": 14,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/grafana.yaml",
+      "line": 73,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/loki.yaml",
+      "line": 110,
+      "source": "matchLabels:"
+    },
+    {
+      "file": "helm/templates/prometheus.yaml",
+      "line": 108,
+      "source": "matchLabels:"
+    }
+  ]
+}

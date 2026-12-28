@@ -1,0 +1,8 @@
+{
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "toolchain": "go version go1.26.10 windows/amd64",
+  "cwd": "plugins/wasm-go/extensions/cache-control",
+  "command": "GOOS=wasip1 GOARCH=wasm CGO_ENABLED=0 go build -mod=readonly -trimpath -buildmode=c-shared -o plugin.wasm .",
+  "sha256": "37de705bfb4b750e13883d5eeb59c5cb860f8c8cf837676ffb120175f7fe292f",
+  "result": "PASS"
+}

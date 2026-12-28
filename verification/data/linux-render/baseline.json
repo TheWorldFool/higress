@@ -1,0 +1,30 @@
+{
+  "git_revision": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "test_source": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+  "runner": "sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd",
+  "exit": 1,
+  "command": [
+    "docker",
+    "run",
+    "--rm",
+    "--network",
+    "none",
+    "--read-only",
+    "--tmpfs",
+    "/tmp:rw,exec,nosuid,size=512m",
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges",
+    "--mount",
+    "type=bind,src=<workspace>\\.higress-tools\\check-5603\\baseline\\helm,dst=/source/helm,readonly",
+    "--mount",
+    "type=bind,src=<workspace>\\higress-selector\\tools\\hack\\test_gateway_selector.py,dst=/source/test_gateway_selector.py,readonly",
+    "--mount",
+    "type=bind,src=<workspace>\\.higress-tools\\linux-amd64,dst=/hbin,readonly",
+    "--entrypoint",
+    "/bin/sh",
+    "sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd",
+    "-c",
+    "set -eu\nmkdir -p /tmp/test/tools/hack\ncd /tmp/test\ncp /source/test_gateway_selector.py tools/hack/\ncp -r /source/helm .\nexport PATH=/hbin:/usr/local/bin:/usr/bin:/bin HOME=/tmp\npython3 -m venv /tmp/helm-selector\n. /tmp/helm-selector/bin/activate\npython3 -m pip install --no-index --no-deps /hbin/pyyaml-*cp312-*.whl\npython3 --version\npython3 -c 'import yaml;print(\"yaml\",yaml.__version__)'\nhelm version --short\nhelm-docs --version\npython3 tools/hack/test_gateway_selector.py\n"
+  ],
+  "expected": "failure in override cases"
+}

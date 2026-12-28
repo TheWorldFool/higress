@@ -1,0 +1,19 @@
+global:
+  local: true
+  volumeWasmPlugins: true
+  onlyPushRouteCluster: false
+gateway:
+  kind: DaemonSet
+  replicas: 1
+  service:
+    type: ClusterIP
+  labels:
+    higress: ''
+  tag: 2.2.8
+  podLabels:
+    higress: shadow
+    team: infra
+controller:
+  tag: 2.2.8
+pilot:
+  tag: 2.2.8

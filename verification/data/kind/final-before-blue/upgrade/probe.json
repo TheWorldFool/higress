@@ -1,0 +1,150 @@
+[
+  {
+    "utc": "2026-12-28T03:24:30+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:33+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:36+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:38+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:41+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:44+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:47+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:50+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:52+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "ConnectionAbortedError [WinError 10053] 你的主机中的软件中止了一个已建立的连接。"
+  },
+  {
+    "utc": "2026-12-28T03:24:55+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:24:58+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "RemoteDisconnected Remote end closed connection without response"
+  },
+  {
+    "utc": "2026-12-28T03:25:01+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": 200,
+    "response_headers": {
+      "content-type": "application/json",
+      "x-content-type-options": "nosniff",
+      "date": "Mon, 28 Dec 2026 03:25:01 GMT",
+      "content-length": "770",
+      "req-cost-time": "21",
+      "req-arrive-time": "1798428301371",
+      "resp-start-time": "1798428301392",
+      "x-envoy-upstream-service-time": "18",
+      "expires": "Mon, 28 Dec 2026 04:25:01 GMT",
+      "cache-control": "max-age=3600",
+      "server": "istio-envoy"
+    },
+    "response_body": "{\n \"path\": \"/foo\",\n \"host\": \"foo.com\",\n \"method\": \"GET\",\n \"proto\": \"HTTP/1.1\",\n \"headers\": {\n  \"Accept-Encoding\": [\n   \"identity\"\n  ],\n  \"Req-Start-Time\": [\n   \"1798428301371\"\n  ],\n  \"User-Agent\": [\n   \"BaiduMobaider/1.1.0\"\n  ],\n  \"X-Envoy-Attempt-Count\": [\n   \"1\"\n  ],\n  \"X-Envoy-Decorator-Operation\": [\n   \"infra-backend-v1.higress-conformance-infra.svc.cluster.local:8080/foo\"\n  ],\n  \"X-Envoy-External-Address\": [\n   \"127.0.0.1\"\n  ],\n  \"X-Envoy-Original-Host\": [\n   \"foo.com\"\n  ],\n  \"X-Forwarded-For\": [\n   \"10.244.0.6\"\n  ],\n  \"X-Forwarded-Proto\": [\n   \"http\"\n  ],\n  \"X-Request-Id\": [\n   \"d0027e15-7439-4c85-b4bc-c755a474f8c7\"\n  ]\n },\n \"namespace\": \"higress-conformance-infra\",\n \"ingress\": \"\",\n \"service\": \"\",\n \"pod\": \"infra-backend-v1-f4456dbcf-k78qn\",\n \"body\": {}\n}",
+    "backend": true,
+    "cache": "max-age=3600",
+    "response_sha256": "a8f6498fc3e7480b3512aa1c0150e758071ce4957a17989359a42bcbc0acdb34"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "utc": "2026-12-28T03:22:14+00:00",
+    "method": "GET",
+    "path": "/foo",
+    "headers": {
+      "Host": "foo.com",
+      "User-Agent": "BaiduMobaider/1.1.0"
+    },
+    "status": null,
+    "error": "ConnectionAbortedError [WinError 10053] 你的主机中的软件中止了一个已建立的连接。"
+  }
+]

@@ -1,0 +1,1 @@
+Error: UPGRADE FAILED: cannot patch "higress-gateway" with kind DaemonSet: DaemonSet.apps "higress-gateway" is invalid: spec.selector: Invalid value: v1.LabelSelector{MatchLabels:map[string]string{"app":"higress-gateway", "higress":"0"}, MatchExpressions:[]v1.LabelSelectorRequirement(nil)}: field is immutable

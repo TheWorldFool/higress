@@ -1,0 +1,92 @@
+{
+  "types": [
+    "BootstrapConfigDump",
+    "ClustersConfigDump",
+    "EcdsConfigDump",
+    "ListenersConfigDump",
+    "ScopedRoutesConfigDump",
+    "RoutesConfigDump",
+    "SecretsConfigDump"
+  ],
+  "active": [
+    {
+      "name": "0.0.0.0_80",
+      "address": {
+        "address": "0.0.0.0",
+        "port_value": 80
+      },
+      "route_config_names": [],
+      "http_filters": [
+        "envoy.filters.http.custom_response",
+        "envoy.filters.http.compressor",
+        "envoy.filters.http.cors",
+        "envoy.filters.http.rbac",
+        "envoy.filters.http.local_ratelimit",
+        "extensions.istio.io/wasmplugin/higress-system.cache-control",
+        "envoy.filters.http.fault",
+        "envoy.filters.http.router"
+      ],
+      "ecds_references": [
+        "extensions.istio.io/wasmplugin/higress-system.cache-control"
+      ],
+      "wasm_files": []
+    }
+  ],
+  "warming": [],
+  "rejected": [],
+  "routes": [
+    {
+      "config": "higress-rds-80.foo.com",
+      "host": [
+        "foo.com"
+      ],
+      "match": {
+        "path": "/foo",
+        "case_sensitive": true
+      },
+      "clusters": [
+        "outbound|8080||infra-backend-v1.higress-conformance-infra.svc.cluster.local"
+      ],
+      "action": "outbound|8080||infra-backend-v1.higress-conformance-infra.svc.cluster.local",
+      "typed_filters": []
+    },
+    {
+      "config": "higress-rds-80.foo.com",
+      "host": [
+        "foo.com"
+      ],
+      "match": {
+        "prefix": "/foo/",
+        "case_sensitive": true
+      },
+      "clusters": [
+        "outbound|8080||infra-backend-v1.higress-conformance-infra.svc.cluster.local"
+      ],
+      "action": "outbound|8080||infra-backend-v1.higress-conformance-infra.svc.cluster.local",
+      "typed_filters": []
+    }
+  ],
+  "ecds": [
+    {
+      "name": "extensions.istio.io/wasmplugin/higress-system.cache-control",
+      "active_reference": true,
+      "version": null,
+      "updated": "2026-12-28T03:32:21.648Z",
+      "types": [
+        "type.googleapis.com/envoy.config.core.v3.TypedExtensionConfig",
+        "type.googleapis.com/envoy.extensions.filters.http.wasm.v3.Wasm",
+        "type.googleapis.com/google.protobuf.StringValue"
+      ],
+      "identity": [
+        "extensions.istio.io/wasmplugin/higress-system.cache-control",
+        "higress-system.cache-control"
+      ],
+      "files": [
+        "/opt/plugins/wasm-go/extensions/cache-control/plugin.wasm"
+      ],
+      "cache_control": true,
+      "path_present": true,
+      "error_state": false
+    }
+  ]
+}

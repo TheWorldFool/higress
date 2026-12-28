@@ -1,0 +1,23 @@
+{
+  "base": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "head": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+  "feature_branch": "fix/helm-gateway-selector-label",
+  "tree": "8d85e0a96f470cbf486fc336a82735d8964eb219",
+  "sha256": "c1743c115df6d5f14d32fc296ab2b28ba24895438913b62ff6bbe7b00d77bee3",
+  "filename": "higress-5580-gateway-selector.patch",
+  "git_apply_check": true,
+  "recreated_exact_git_tree": true,
+  "files": {
+    ".github/workflows/build-and-test.yaml": "0a0a878ad2767bd6564915f95b5c9698d7a283a88136d0a1b4e8f8744c401fa8",
+    "changes/helm-gateway-selector.md": "2d9e9366dc610d8403c2b2c9e232f883b49067500a0d7e250d9baaeab0d94e12",
+    "helm/core/README.md": "370c220366ad6f85a32360f8ade457ac78f8cc2e08eeeedd729fe1c40efc907f",
+    "helm/core/templates/_helpers.tpl": "22ba905b32fe26b86ed313313fbe5009ec59d75e4ba52712d051480f5fc2af36",
+    "helm/core/templates/_pod.tpl": "14fa0f61e5f786c7ddb78e6582808d34f7c180415110e755aca5accc84694a4d",
+    "helm/core/templates/controller-deployment.yaml": "1992ceacbbbb54b8ba23c7a5d39a57ec4209ca8cb26857afc16b6082ceb4d5c4",
+    "helm/core/values.yaml": "ee2abd518a2b5d6e6972e32f7d1d24588e33060e4fb271998b94694bb168d454",
+    "helm/higress/README.md": "c56a89093bd9d70515cdd977549bf14caec3b5413fe1e96599f31defbb5ed588",
+    "pkg/ingress/config/gateway_selector_test.go": "9df84d92c8cb6b98b59e1c5f96c98dcafca1e62274e68854106f5e8a4b80205b",
+    "pkg/ingress/config/inference_endpoint_picker_test.go": "0f3d136b9d931dfbc6eedb0a75674680fb000040ba03f6642534ee71c8337fa0",
+    "tools/hack/test_gateway_selector.py": "d474f82a94584df7fc9a106e6d8f30470274ddae816e860944cdb309643af00f"
+  }
+}

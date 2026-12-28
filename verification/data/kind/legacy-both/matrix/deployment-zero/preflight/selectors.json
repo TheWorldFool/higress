@@ -1,0 +1,24 @@
+{
+  "Deployment": {
+    "before": {
+      "matchLabels": {
+        "app": "higress-gateway"
+      }
+    },
+    "after": {
+      "matchLabels": {
+        "app": "higress-gateway",
+        "higress": "0"
+      }
+    }
+  },
+  "Service": {
+    "before": {
+      "app": "higress-gateway"
+    },
+    "after": {
+      "app": "higress-gateway",
+      "higress": "0"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "action": "install",
+  "revision": 1,
+  "status": "deployed",
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "values": "daemonset-empty-podlabels.yaml",
+  "sha256": "cb8b8d5380abb1a9c93754278e79e30abbcc667e1affd380e1b301e213b38cc8",
+  "time": "2026-12-28T03:35:40+00:00"
+}

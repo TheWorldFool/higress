@@ -1,0 +1,1273 @@
+Processing /hbin/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: pyyaml
+Successfully installed pyyaml-6.0.3
+Python 3.12.16
+yaml 6.0.3
+v3.17.3+ge4da497
+helm-docs version 1.14.2
+
+FFFFFFFFEEEEEEEEEEFFFFFFFFFFFFFFFFEEEEFFFFFFFFEEEEFFFFFFFFEEEEEEEEEEFFFFFFFFFFFFFFFFEEEEFFFFFFFFEEEE
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with empty string', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with empty string', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='empty string', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='empty string', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='set null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='set null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='conflicting Pod label', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 100, in check_selectors
+    specs = render(case, kind, metrics)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 86, in render
+    for doc in yaml.load_all(rendered, Loader=UniqueKeyLoader)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/__init__.py", line 93, in load_all
+    yield loader.get_data()
+          ^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 45, in get_data
+    return self.construct_document(self.get_node())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 60, in construct_document
+    for dummy in generator:
+                 ^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 413, in construct_yaml_map
+    value = self.construct_mapping(node)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 21, in construct_mapping
+    raise yaml.constructor.ConstructorError(
+yaml.constructor.ConstructorError: while loading a mapping
+  in "<byte string>", line 751, column 9:
+            sidecar.istio.io/inject: "false"
+            ^
+duplicate key 'higress'
+  in "<byte string>", line 755, column 9:
+            higress: "blue"
+            ^
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='conflicting Pod label', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 100, in check_selectors
+    specs = render(case, kind, metrics)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 86, in render
+    for doc in yaml.load_all(rendered, Loader=UniqueKeyLoader)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/__init__.py", line 93, in load_all
+    yield loader.get_data()
+          ^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 45, in get_data
+    return self.construct_document(self.get_node())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 60, in construct_document
+    for dummy in generator:
+                 ^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 413, in construct_yaml_map
+    value = self.construct_mapping(node)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 21, in construct_mapping
+    raise yaml.constructor.ConstructorError(
+yaml.constructor.ConstructorError: while loading a mapping
+  in "<byte string>", line 751, column 9:
+            sidecar.istio.io/inject: "false"
+            ^
+duplicate key 'higress'
+  in "<byte string>", line 755, column 9:
+            higress: "blue"
+            ^
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='empty with conflicting Pod label', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 122, in check_selectors
+    kind: workload["selector"]["matchLabels"]["higress"],
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='empty with conflicting Pod label', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 122, in check_selectors
+    kind: workload["selector"]["matchLabels"]["higress"],
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with empty string', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with empty string', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='empty string', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='empty string', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='set null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='set null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 118, in check_selectors
+    pod_label = labels["higress"]
+                ~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='conflicting Pod label', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 100, in check_selectors
+    specs = render(case, kind, metrics)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 86, in render
+    for doc in yaml.load_all(rendered, Loader=UniqueKeyLoader)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/__init__.py", line 93, in load_all
+    yield loader.get_data()
+          ^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 45, in get_data
+    return self.construct_document(self.get_node())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 60, in construct_document
+    for dummy in generator:
+                 ^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 413, in construct_yaml_map
+    value = self.construct_mapping(node)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 21, in construct_mapping
+    raise yaml.constructor.ConstructorError(
+yaml.constructor.ConstructorError: while loading a mapping
+  in "<byte string>", line 476, column 9:
+            sidecar.istio.io/inject: "false"
+            ^
+duplicate key 'higress'
+  in "<byte string>", line 480, column 9:
+            higress: "blue"
+            ^
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='conflicting Pod label', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 100, in check_selectors
+    specs = render(case, kind, metrics)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 86, in render
+    for doc in yaml.load_all(rendered, Loader=UniqueKeyLoader)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/__init__.py", line 93, in load_all
+    yield loader.get_data()
+          ^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 45, in get_data
+    return self.construct_document(self.get_node())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 60, in construct_document
+    for dummy in generator:
+                 ^^^^^^^^^
+  File "/tmp/helm-selector/lib/python3.12/site-packages/yaml/constructor.py", line 413, in construct_yaml_map
+    value = self.construct_mapping(node)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 21, in construct_mapping
+    raise yaml.constructor.ConstructorError(
+yaml.constructor.ConstructorError: while loading a mapping
+  in "<byte string>", line 476, column 9:
+            sidecar.istio.io/inject: "false"
+            ^
+duplicate key 'higress'
+  in "<byte string>", line 480, column 9:
+            higress: "blue"
+            ^
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='empty with conflicting Pod label', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 122, in check_selectors
+    kind: workload["selector"]["matchLabels"]["higress"],
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+ERROR: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='empty with conflicting Pod label', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 122, in check_selectors
+    kind: workload["selector"]["matchLabels"]["higress"],
+          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+KeyError: 'higress'
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='renamed with override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='renamed with override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='renamed with override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='string false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='string false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='leading zeros', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='leading zeros', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='leading zeros', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='leading zeros', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='YAML number', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML number', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='YAML number', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML number', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='YAML true', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML true', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='Deployment', case='YAML true', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='Deployment', case='YAML true', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'blue'
+- higress-system-higress-gateway
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='renamed with override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with override', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='renamed with override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='renamed with override', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-edge' != 'blue'
+- higress-system-edge
++ blue
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string null', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string null', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'null'
+- higress-system-higress-gateway
++ null
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string zero', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string zero', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '0'
+- higress-system-higress-gateway
++ 0
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string false', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='string false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='string false', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'false'
+- higress-system-higress-gateway
++ false
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='leading zeros', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='leading zeros', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='leading zeros', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='leading zeros', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '001'
+- higress-system-higress-gateway
++ 001
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='YAML number', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML number', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='YAML number', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML number', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != '123'
+- higress-system-higress-gateway
++ 123
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='YAML true', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML true', metrics=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (source='Controller', kind='DaemonSet', case='YAML true', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 135, in check_selectors
+    self.assertEqual(value, case.expected)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+======================================================================
+FAIL: test_gateway_selectors (__main__.GatewaySelectorTest.test_gateway_selectors) (kind='DaemonSet', case='YAML true', metrics=True)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 97, in test_gateway_selectors
+    self.check_selectors(case, kind, metrics)
+  File "/tmp/test/tools/hack/test_gateway_selector.py", line 136, in check_selectors
+    self.assertEqual(selector_value, pod_label)
+AssertionError: 'higress-system-higress-gateway' != 'true'
+- higress-system-higress-gateway
++ true
+
+
+----------------------------------------------------------------------
+Ran 1 test in 48.071s
+
+FAILED (failures=64, errors=36)

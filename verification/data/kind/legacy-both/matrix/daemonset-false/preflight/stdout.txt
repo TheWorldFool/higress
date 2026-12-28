@@ -1,0 +1,30 @@
+Preflight tools
+v3.17.3+ge4da497
+v1.36.1
+jq-1.8.1
+yq (https://github.com/mikefarah/yq/) version v4.47.2
+kind-hg5603-legacy-both-a35348
+Backup <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz, deployed revision 1
+Checking DaemonSet/higress-gateway against templates/daemonset.yaml
+--- <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz/old-DaemonSet.json	2026-12-28 11:33:03.588597300 +0800
++++ <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz/new-DaemonSet.json	2026-12-28 11:33:03.626344000 +0800
+@@ -1,5 +1,6 @@
+ {
+   "matchLabels": {
+-    "app": "higress-gateway"
++    "app": "higress-gateway",
++    "higress": "false"
+   }
+ }
+Review the DaemonSet selector change before proceeding
+Checking Service/higress-gateway against templates/service.yaml
+--- <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz/old-Service.json	2026-12-28 11:33:04.145827000 +0800
++++ <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz/new-Service.json	2026-12-28 11:33:04.181680800 +0800
+@@ -1,3 +1,4 @@
+ {
+-  "app": "higress-gateway"
++  "app": "higress-gateway",
++  "higress": "false"
+ }
+Review the Service selector change before proceeding
+saved=<workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.zzVU97sUUz

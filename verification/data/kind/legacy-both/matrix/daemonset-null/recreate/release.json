@@ -1,0 +1,9 @@
+{
+  "action": "upgrade",
+  "revision": 4,
+  "status": "deployed",
+  "source": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+  "values": "values.json",
+  "sha256": "3107e8625eb6b99aca320a5bee9d1b55b30e8d334d58fca60c22624094e37606",
+  "time": "2026-12-28T03:30:33+00:00"
+}

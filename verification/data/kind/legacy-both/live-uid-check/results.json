@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "Deployment",
+    "case": "deployment-null",
+    "sha": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+    "backup_uid_was": "57ff65ac-9a41-4ed8-b142-d6b4ff3f42c4",
+    "backup_uid_injected": "39872fda-bca0-4ca1-a35f-c8db133210c8",
+    "result": "STOP: Cannot verify workload UID, ownership or selector",
+    "exit": 1,
+    "mutation_reached": false,
+    "next_command_ran": false,
+    "source": "Complete backup with only the saved UID deliberately altered. Live helm status and kubectl get were allowed. All writes stubbed to fail."
+  },
+  {
+    "kind": "DaemonSet",
+    "case": "daemonset-empty",
+    "sha": "1d1495e844bc6a922b0cc109795813ed28fc1070",
+    "backup_uid_was": "c62d15ff-5e90-4ce0-a96c-6defd946ef20",
+    "backup_uid_injected": "3f92fc43-00db-41e4-8a54-b0e19a83719d",
+    "result": "STOP: Cannot verify workload UID, ownership or selector",
+    "exit": 1,
+    "mutation_reached": false,
+    "next_command_ran": false,
+    "source": "Complete backup with only the saved UID deliberately altered. Live helm status and kubectl get were allowed. All writes stubbed to fail."
+  }
+]

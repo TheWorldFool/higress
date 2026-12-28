@@ -1,0 +1,123 @@
+=== RUN   TestGatewaySelectorFromChart
+=== RUN   TestGatewaySelectorFromChart/default
+=== RUN   TestGatewaySelectorFromChart/blue
+--- PASS: TestGatewaySelectorFromChart (1.65s)
+    --- PASS: TestGatewaySelectorFromChart/default (0.87s)
+    --- PASS: TestGatewaySelectorFromChart/blue (0.78s)
+=== RUN   TestConvertBuiltinInferenceEndpointPicker
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/app
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/higress
+--- PASS: TestConvertBuiltinInferenceEndpointPicker (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/app (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/higress (0.00s)
+=== RUN   TestStripMcpServerConfigHeader
+=== RUN   TestStripMcpServerConfigHeader/empty_route_headers
+=== RUN   TestStripMcpServerConfigHeader/preserve_other_header_operations
+--- PASS: TestStripMcpServerConfigHeader (0.00s)
+    --- PASS: TestStripMcpServerConfigHeader/empty_route_headers (0.00s)
+    --- PASS: TestStripMcpServerConfigHeader/preserve_other_header_operations (0.00s)
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Ingress
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Nacos_McpServer_CRD
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Gateway_API_HTTPRoute
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Gateway_API_GRPCRoute
+=== RUN   TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/console_and_internal
+--- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes (0.02s)
+    --- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Ingress (0.01s)
+    --- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Nacos_McpServer_CRD (0.01s)
+    --- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Gateway_API_HTTPRoute (0.00s)
+    --- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/Gateway_API_GRPCRoute (0.00s)
+    --- PASS: TestListStripsMcpServerConfigHeaderFromGeneratedRoutes/console_and_internal (0.00s)
+=== RUN   TestNormalizeWeightedCluster
+=== RUN   TestNormalizeWeightedCluster/#00
+=== RUN   TestNormalizeWeightedCluster/#01
+=== RUN   TestNormalizeWeightedCluster/#02
+=== RUN   TestNormalizeWeightedCluster/#03
+--- PASS: TestNormalizeWeightedCluster (0.00s)
+    --- PASS: TestNormalizeWeightedCluster/#00 (0.00s)
+    --- PASS: TestNormalizeWeightedCluster/#01 (0.00s)
+    --- PASS: TestNormalizeWeightedCluster/#02 (0.00s)
+    --- PASS: TestNormalizeWeightedCluster/#03 (0.00s)
+=== RUN   TestVirtualServiceNameAndClusterID
+--- PASS: TestVirtualServiceNameAndClusterID (0.00s)
+=== RUN   TestPreparePassthroughTLSHostOwnersRequiresPassthroughHost
+--- PASS: TestPreparePassthroughTLSHostOwnersRequiresPassthroughHost (0.00s)
+=== RUN   TestPreparePassthroughTLSHostOwnersUsesFirstRootPathOwner
+--- PASS: TestPreparePassthroughTLSHostOwnersUsesFirstRootPathOwner (0.00s)
+=== RUN   TestPreparePassthroughTLSHostOwnersIgnoresHTTPOnlyIngressForHTTPSFallback
+--- PASS: TestPreparePassthroughTLSHostOwnersIgnoresHTTPOnlyIngressForHTTPSFallback (0.00s)
+=== RUN   TestConvertGatewaysHonorsFirstRootPathSSLPassthroughOwner
+--- PASS: TestConvertGatewaysHonorsFirstRootPathSSLPassthroughOwner (0.01s)
+=== RUN   TestConvertGatewaysUsesFirstRootOwnerWhenLaterIngressEnablesSSLPassthrough
+--- PASS: TestConvertGatewaysUsesFirstRootOwnerWhenLaterIngressEnablesSSLPassthrough (0.00s)
+=== RUN   TestConvertVirtualServiceUsesFirstRootOwnerWhenLaterIngressEnablesSSLPassthrough
+--- PASS: TestConvertVirtualServiceUsesFirstRootOwnerWhenLaterIngressEnablesSSLPassthrough (0.00s)
+=== RUN   TestConvertGatewaysForIngress
+=== RUN   TestConvertGatewaysForIngress/ingress_v1beta1
+=== RUN   TestConvertGatewaysForIngress/ingress_v1
+--- PASS: TestConvertGatewaysForIngress (0.02s)
+    --- PASS: TestConvertGatewaysForIngress/ingress_v1beta1 (0.01s)
+    --- PASS: TestConvertGatewaysForIngress/ingress_v1 (0.00s)
+=== RUN   TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols
+=== RUN   TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1beta1/port_level
+=== RUN   TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1beta1/service_level
+=== RUN   TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1/port_level
+=== RUN   TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1/service_level
+--- PASS: TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols (0.00s)
+    --- PASS: TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1beta1/port_level (0.00s)
+    --- PASS: TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1beta1/service_level (0.00s)
+    --- PASS: TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1/port_level (0.00s)
+    --- PASS: TestConvertDestinationRuleForMcpBridgeMixedDestinationProtocols/ingress_v1/service_level (0.00s)
+=== RUN   TestConstructBasicAuthEnvoyFilter
+--- PASS: TestConstructBasicAuthEnvoyFilter (0.00s)
+=== RUN   TestTemplateProcessor_ProcessConfig
+=== RUN   TestTemplateProcessor_ProcessConfig/simple_api_key_reference
+=== RUN   TestTemplateProcessor_ProcessConfig/config_with_multiple_fields
+=== RUN   TestTemplateProcessor_ProcessConfig/auth_config_with_default_namespace
+=== RUN   TestTemplateProcessor_ProcessConfig/config_with_default_and_non-default_namespaces_(default_first)
+=== RUN   TestTemplateProcessor_ProcessConfig/config_with_default_and_non-default_namespaces_(non-default_first)
+=== RUN   TestTemplateProcessor_ProcessConfig/non-existent_secret
+    --- PASS: TestTemplateProcessor_ProcessConfig/simple_api_key_reference (0.00s)
+    --- PASS: TestTemplateProcessor_ProcessConfig/config_with_multiple_fields (0.00s)
+    --- PASS: TestTemplateProcessor_ProcessConfig/auth_config_with_default_namespace (0.00s)
+    --- PASS: TestTemplateProcessor_ProcessConfig/config_with_default_and_non-default_namespaces_(default_first) (0.00s)
+    --- PASS: TestTemplateProcessor_ProcessConfig/config_with_default_and_non-default_namespaces_(non-default_first) (0.00s)
+    --- PASS: TestTemplateProcessor_ProcessConfig/non-existent_secret (0.00s)
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/annotations_without_references_are_returned_untouched
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/same_namespace_reference_is_preserved_byte_identically
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/cross_namespace_reference_is_replaced_with_an_opaque_placeholder
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/short_form_reference_is_expanded_to_the_owner_namespace
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/an_unknown_owner_namespace_refuses_every_reference
+=== RUN   TestTemplateProcessor_RestrictTemplatesToNamespace/defused_references_can_never_be_resolved
+--- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/annotations_without_references_are_returned_untouched (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/same_namespace_reference_is_preserved_byte_identically (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/cross_namespace_reference_is_replaced_with_an_opaque_placeholder (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/short_form_reference_is_expanded_to_the_owner_namespace (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/an_unknown_owner_namespace_refuses_every_reference (0.00s)
+    --- PASS: TestTemplateProcessor_RestrictTemplatesToNamespace/defused_references_can_never_be_resolved (0.00s)
+=== RUN   TestTemplateProcessor_TenantAnnotationEndToEnd
+--- PASS: TestTemplateProcessor_TenantAnnotationEndToEnd (0.00s)
+=== RUN   TestTemplateProcessor_ProcessConfigAllowsCrossNamespace
+--- PASS: TestTemplateProcessor_ProcessConfigAllowsCrossNamespace (0.00s)
+=== RUN   TestNormalizeKWeightedCluster
+=== RUN   TestNormalizeKWeightedCluster/#00
+    --- PASS: TestNormalizeKWeightedCluster/#00 (0.00s)
+    --- PASS: TestNormalizeKWeightedCluster/#01 (0.00s)
+    --- PASS: TestNormalizeKWeightedCluster/#02 (0.00s)
+    --- PASS: TestNormalizeKWeightedCluster/#03 (0.00s)
+=== RUN   TestConvertGatewaysForKIngress
+=== RUN   TestConvertGatewaysForKIngress/kingress
+    --- PASS: TestConvertGatewaysForKIngress/kingress (0.01s)
+=== RUN   TestSecretConfigMgr
+=== RUN   TestSecretConfigMgr/AddConfig
+=== RUN   TestSecretConfigMgr/DeleteConfig
+=== RUN   TestSecretConfigMgr/HandleSecretChange
+=== RUN   TestSecretConfigMgr/FullPushForSecretUpdate
+--- PASS: TestSecretConfigMgr (0.00s)
+    --- PASS: TestSecretConfigMgr/AddConfig (0.00s)
+    --- PASS: TestSecretConfigMgr/DeleteConfig (0.00s)
+    --- PASS: TestSecretConfigMgr/HandleSecretChange (0.00s)
+    --- PASS: TestSecretConfigMgr/FullPushForSecretUpdate (0.00s)
+PASS

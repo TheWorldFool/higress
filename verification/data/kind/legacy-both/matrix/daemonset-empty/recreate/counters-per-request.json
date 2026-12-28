@@ -1,0 +1,42 @@
+[
+  {
+    "at": "2026-12-28T03:29:27+00:00",
+    "sample": 1,
+    "ecds_rejections": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:29:28+00:00",
+    "sample": 2,
+    "ecds_rejections": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:29:29+00:00",
+    "sample": 3,
+    "ecds_rejections": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:29:30+00:00",
+    "sample": 4,
+    "ecds_rejections": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "xds_connected": 1
+  },
+  {
+    "at": "2026-12-28T03:29:30+00:00",
+    "sample": 5,
+    "ecds_rejections": {
+      "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+    },
+    "xds_connected": 1
+  }
+]

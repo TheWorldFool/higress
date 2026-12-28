@@ -1,0 +1,9 @@
+{
+  "action": "install",
+  "revision": 1,
+  "status": "deployed",
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "values": "blue.yaml",
+  "sha256": "f0c1e08b4bdf425b9bef523f701869f19283951d2ed80d324068c9287bdea23e",
+  "time": "2026-12-28T03:20:09+00:00"
+}

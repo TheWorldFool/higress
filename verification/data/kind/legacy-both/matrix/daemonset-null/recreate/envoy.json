@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-28T03:30:42+00:00",
+  "config_dump_sha256": "da73ec71bf81e0f771d0616cb9bed4ce7aa90ea8dc45550230e0b38563bf468a",
+  "stats_sha256": "fbc991e36ecc09c833bd2d4cc8be401934fcb5b715e96ff3c17f352849c8abd3",
+  "ecds_update_rejected": {
+    "extension_config_discovery.http_filter.extensions.istio.io/wasmplugin/higress-system.cache-control.update_rejected": 0
+  },
+  "active": [
+    "0.0.0.0_80"
+  ],
+  "routes_for_host": 2,
+  "cache_filter_active": true,
+  "ecds_filters": 1,
+  "warming": [],
+  "rejected": []
+}

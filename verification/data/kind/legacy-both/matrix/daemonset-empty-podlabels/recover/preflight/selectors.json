@@ -1,0 +1,24 @@
+{
+  "DaemonSet": {
+    "before": {
+      "matchLabels": {
+        "app": "higress-gateway"
+      }
+    },
+    "after": {
+      "matchLabels": {
+        "app": "higress-gateway",
+        "higress": "higress-system-higress-gateway"
+      }
+    }
+  },
+  "Service": {
+    "before": {
+      "app": "higress-gateway"
+    },
+    "after": {
+      "app": "higress-gateway",
+      "higress": "higress-system-higress-gateway"
+    }
+  }
+}

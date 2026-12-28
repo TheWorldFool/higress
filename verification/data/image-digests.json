@@ -1,0 +1,37 @@
+{
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway:2.2.8": {
+    "tag_digest": "sha256:05ccfe6db529b58fb4e3efcedd574a17d142abe8e5c1f033b579a057c23d8eab",
+    "linux_amd64_manifest": "sha256:21b5979d6c02a1097186fe579e6130878ee57330eed78f294acc3d0e77bee6d0",
+    "configuration_digest": "sha256:2178830d04d44e3ca873c2214407a9e05a09472d1397f64448fe41167f1a1307"
+  },
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/higress:2.2.8": {
+    "tag_digest": "sha256:e0855883809276d824218eb4e3061fa401decaed524b12b866e3e4716ceea2aa",
+    "linux_amd64_manifest": "sha256:7cccc8405faf3fe2d91306ffeab8f55e92746a8514ffe8e8895d88a2e193e32f",
+    "configuration_digest": "sha256:b2387f9c301a80c643e572cdce0492824ab2758617fa82a0d80c356151146b17"
+  },
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/pilot:2.2.8": {
+    "tag_digest": "sha256:5b8069bb8122cc6fbe4048029f221cc72e6d470a916cd844805ffa111fe85c57",
+    "linux_amd64_manifest": "sha256:121b6624df7acc1ef405d88fd5ca2578086acbe2ee0415ed3831da93c8c8107f",
+    "configuration_digest": "sha256:6d5938cbc5fc7f6098e66b8169af21fc496a7e69bb03d44a9901368b567aeae7"
+  },
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/echo-server:1.3.0": {
+    "tag_digest": "sha256:3b63248522e9fec0d7732578f0dd9ebcff2c2d091eb42b3bfe8e00a9513d5678",
+    "linux_amd64_manifest": "sha256:3b63248522e9fec0d7732578f0dd9ebcff2c2d091eb42b3bfe8e00a9513d5678",
+    "configuration_digest": "sha256:9ade799723026170d7e7f82eeffc1518d8af5df6795bd81496b0ad7665ccb370"
+  },
+  "kindest/node:v1.30.0": {
+    "tag_digest": "sha256:047357ac0cfea04663786a612ba1eaba9702bef25227a794b52890dd8bcd692e",
+    "linux_amd64_manifest": "sha256:2af5d1b382926abcd6336312d652cd045b7cc47475844a608669c71b1fefcfbc",
+    "configuration_digest": "sha256:9319cf209ac58c5f091c9cb183fdd8784e753cfb5b1b3cb6692b26abd8d4efac"
+  },
+  "library/python:3.12-slim": {
+    "tag_digest": "sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76",
+    "linux_amd64_manifest": "sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd",
+    "configuration_digest": "sha256:723f5e668f1236dad0dddf33cafd94cf6761ae91d42885cc04213133fb41d6d9"
+  },
+  "library/golang:1.26.10-bookworm": {
+    "tag_digest": "sha256:5de7c99eb78ca5e515a4c340235d0955ec5964a5071c492c15503d7c267da473",
+    "linux_amd64_manifest": "sha256:2dcb1e14f35e4cc1db2186947cba2d19a9fce4d48a27c50658bd203c90fcc183",
+    "configuration_digest": "sha256:93c9cc81d720d1ff82111b60a91820a263f3735a4dbb1efe189e63ec3a76e578"
+  }
+}

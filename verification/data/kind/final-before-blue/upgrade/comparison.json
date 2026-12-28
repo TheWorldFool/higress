@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "same_workload_uid": true,
+    "same_selector": true,
+    "same_service_uid": true,
+    "same_pod_uid": true,
+    "new_controller_pod": true,
+    "same_values": true,
+    "now_blue": true
+  },
+  "unchanged": {
+    "workload": true,
+    "service": true,
+    "gateway": true,
+    "mounted_wasm_sha256": true
+  }
+}

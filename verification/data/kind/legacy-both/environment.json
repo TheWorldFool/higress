@@ -1,0 +1,13 @@
+{
+  "name": "hg5603-legacy-both-a35348",
+  "started": "2026-12-28T03:13:23+00:00",
+  "base": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "helm": "v3.17.3+ge4da497",
+  "kind": "kind v0.23.0 go1.21.10 windows/amd64",
+  "kubernetes": "v1.30.0",
+  "wasm_sha256": "37de705bfb4b750e13883d5eeb59c5cb860f8c8cf837676ffb120175f7fe292f",
+  "node_index": "047357ac0cfea04663786a612ba1eaba9702bef25227a794b52890dd8bcd692e",
+  "docker_server": "29.6.1",
+  "candidate_when_cluster_created": "61d8a94f2e52917179bbcf96c88a8d3e15c81b7d",
+  "matrix_candidate": "1d1495e844bc6a922b0cc109795813ed28fc1070"
+}

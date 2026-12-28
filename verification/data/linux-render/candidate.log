@@ -1,0 +1,22 @@
+Processing /hbin/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Installing collected packages: pyyaml
+Successfully installed pyyaml-6.0.3
+Python 3.12.16
+yaml 6.0.3
+v3.17.3+ge4da497
+helm-docs version 1.14.2
+==> Linting ./helm/core
+
+1 chart(s) linted, 0 chart(s) failed
+==> Linting ./helm/core
+
+1 chart(s) linted, 0 chart(s) failed
+helm-docs exact match
+
+time="2026-12-28T03:23:55Z" level=info msg="Found Chart directories [.]"
+time="2026-12-28T03:23:55Z" level=info msg="Generating README Documentation for chart /tmp/test/helm/higress"
+.
+----------------------------------------------------------------------
+Ran 1 test in 50.593s
+
+OK

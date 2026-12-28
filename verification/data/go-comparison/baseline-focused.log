@@ -1,0 +1,20 @@
+=== RUN   TestGatewaySelectorFromChart
+=== RUN   TestGatewaySelectorFromChart/default
+=== RUN   TestGatewaySelectorFromChart/blue
+    gateway_selector_test.go:62: 
+        	Error Trace:	github.com/alibaba/higress/v2/pkg/ingress/config/gateway_selector_test.go:62
+        	Error:      	Not equal: 
+        	            	expected: "blue"
+        	            	actual  : "higress-system-higress-gateway"
+        	            	Diff:
+        	Test:       	TestGatewaySelectorFromChart/blue
+--- FAIL: TestGatewaySelectorFromChart (1.50s)
+    --- PASS: TestGatewaySelectorFromChart/default (0.87s)
+    --- FAIL: TestGatewaySelectorFromChart/blue (0.62s)
+=== RUN   TestConvertBuiltinInferenceEndpointPicker
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/app
+=== RUN   TestConvertBuiltinInferenceEndpointPicker/higress
+--- PASS: TestConvertBuiltinInferenceEndpointPicker (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/app (0.00s)
+    --- PASS: TestConvertBuiltinInferenceEndpointPicker/higress (0.00s)
+FAIL

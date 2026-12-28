@@ -1,0 +1,6 @@
+{
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/echo-server:1.3.0": "sha256:9ade799723026170d7e7f82eeffc1518d8af5df6795bd81496b0ad7665ccb370",
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/gateway:2.2.8": "sha256:2178830d04d44e3ca873c2214407a9e05a09472d1397f64448fe41167f1a1307",
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/higress:2.2.8": "sha256:b2387f9c301a80c643e572cdce0492824ab2758617fa82a0d80c356151146b17",
+  "higress-registry.cn-hangzhou.cr.aliyuncs.com/higress/pilot:2.2.8": "sha256:6d5938cbc5fc7f6098e66b8169af21fc496a7e69bb03d44a9901368b567aeae7"
+}

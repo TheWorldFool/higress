@@ -1,0 +1,13 @@
+{
+  "source": "https://higress.io/helm-charts/higress-console-2.2.8.tgz",
+  "registry": "https://higress.io/helm-charts/",
+  "digest": "4b08968632fb2cdec8a14e9d5071e8b33a153101e80b15f1254451ec804da252",
+  "matches": [
+    [
+      "higress-console/templates/prometheus.yaml",
+      58,
+      "          regex: higress-gateway"
+    ]
+  ],
+  "scope": "Static search of Higress console 2.2.8 chart templates and values, not a console runtime test."
+}

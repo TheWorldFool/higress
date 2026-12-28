@@ -1,0 +1,30 @@
+Preflight tools
+v3.17.3+ge4da497
+v1.36.1
+jq-1.8.1
+yq (https://github.com/mikefarah/yq/) version v4.47.2
+kind-hg5603-legacy-both-a35348
+Backup <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT, deployed revision 3
+Checking Deployment/higress-gateway against templates/deployment.yaml
+--- <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT/old-Deployment.json	2026-12-28 11:27:17.965201400 +0800
++++ <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT/new-Deployment.json	2026-12-28 11:27:18.024108400 +0800
+@@ -1,5 +1,6 @@
+ {
+   "matchLabels": {
+-    "app": "higress-gateway"
++    "app": "higress-gateway",
++    "higress": "false"
+   }
+ }
+Review the Deployment selector change before proceeding
+Checking Service/higress-gateway against templates/service.yaml
+--- <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT/old-Service.json	2026-12-28 11:27:19.017699300 +0800
++++ <workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT/new-Service.json	2026-12-28 11:27:19.088947700 +0800
+@@ -1,3 +1,4 @@
+ {
+-  "app": "higress-gateway"
++  "app": "higress-gateway",
++  "higress": "false"
+ }
+Review the Service selector change before proceeding
+saved=<workspace>/.higress-tools/check-5603/clusters/legacy-both/tmp.I2n997MfFT

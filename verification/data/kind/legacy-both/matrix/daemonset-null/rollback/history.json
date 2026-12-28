@@ -1,0 +1,42 @@
+[
+  {
+    "revision": 1,
+    "updated": "2026-12-28T11:29:55.9017822+08:00",
+    "status": "superseded",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Install complete"
+  },
+  {
+    "revision": 2,
+    "updated": "2026-12-28T11:30:12.7497324+08:00",
+    "status": "failed",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Upgrade \"higress\" failed: cannot patch \"higress-gateway\" with kind DaemonSet: DaemonSet.apps \"higress-gateway\" is invalid: spec.selector: Invalid value: v1.LabelSelector{MatchLabels:map[string]string{\"app\":\"higress-gateway\", \"higress\":\"higress-system-higress-gateway\"}, MatchExpressions:[]v1.LabelSelectorRequirement(nil)}: field is immutable"
+  },
+  {
+    "revision": 3,
+    "updated": "2026-12-28T11:30:16.6207561+08:00",
+    "status": "superseded",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Rollback to 1"
+  },
+  {
+    "revision": 4,
+    "updated": "2026-12-28T11:30:32.2531948+08:00",
+    "status": "superseded",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Upgrade complete"
+  },
+  {
+    "revision": 5,
+    "updated": "2026-12-28T11:30:50.9582297+08:00",
+    "status": "deployed",
+    "chart": "higress-core-2.2.8",
+    "app_version": "2.2.8",
+    "description": "Rollback to 1"
+  }
+]

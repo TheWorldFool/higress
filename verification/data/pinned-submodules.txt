@@ -1,0 +1,7 @@
+ 0b37c366dfc09c0d780e4b1dc5b6a92b6c992ce6 envoy/envoy (heads/envoy-1.36)
+ 4f11f65d9bc54bb8b18f1cc7c25460d3f8afef75 envoy/go-control-plane (4f11f65)
+ efc0fe428cccecc0285dbf51e2023f8e0422597c istio/api (efc0fe4)
+ 09ed8dc4e7484d303c931fa42df7f7c728296923 istio/client-go (09ed8dc)
+ 383f79d0ccdba5d856a7f765b97cacba7c209dca istio/istio (heads/istio-1.27)
+ 15c662994e6515201dc106a2ec3de85ed50e8078 istio/pkg (heads/istio-1.19)
+ 919836551144ad42c41bbe25597d74c1b9cb8421 istio/proxy (9198365)

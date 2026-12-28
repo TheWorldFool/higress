@@ -1,0 +1,9 @@
+{
+  "action": "install",
+  "revision": 1,
+  "status": "deployed",
+  "source": "6bfed3cca17398308f2ffda19337a876aa5520af",
+  "values": "deployment-empty-podlabels.yaml",
+  "sha256": "19e4b51667eca149851ab323c37e5128bd4b79d5ccc408668be9afb3149b9a8c",
+  "time": "2026-12-28T03:34:31+00:00"
+}

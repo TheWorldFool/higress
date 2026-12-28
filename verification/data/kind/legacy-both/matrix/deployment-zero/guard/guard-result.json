@@ -1,0 +1,42 @@
+[
+  {
+    "case": "incomplete-backup",
+    "exit": 1,
+    "delete_reached": false,
+    "upgrade_reached": false,
+    "subsequent_line_ran": false,
+    "message": "STOP: Missing or unreadable backup history.json"
+  },
+  {
+    "case": "missing-backup",
+    "exit": 1,
+    "delete_reached": false,
+    "upgrade_reached": false,
+    "subsequent_line_ran": false,
+    "message": "STOP: Missing or unreadable backup history.json"
+  },
+  {
+    "case": "revision-changed",
+    "exit": 1,
+    "delete_reached": false,
+    "upgrade_reached": false,
+    "subsequent_line_ran": false,
+    "message": "STOP: Release revision changed from 999999 to 1"
+  },
+  {
+    "case": "premature-upgrade",
+    "exit": 1,
+    "delete_reached": false,
+    "upgrade_reached": false,
+    "subsequent_line_ran": false,
+    "message": "STOP: Selector change requires a completed maintenance-window recreation step"
+  },
+  {
+    "case": "workload-still-present",
+    "exit": 1,
+    "delete_reached": false,
+    "upgrade_reached": false,
+    "subsequent_line_ran": false,
+    "message": "STOP: Gateway workload still exists"
+  }
+]

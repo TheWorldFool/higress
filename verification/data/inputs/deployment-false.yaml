@@ -1,0 +1,16 @@
+global:
+  local: true
+  volumeWasmPlugins: true
+  onlyPushRouteCluster: false
+gateway:
+  kind: Deployment
+  replicas: 1
+  service:
+    type: ClusterIP
+  labels:
+    higress: false
+  tag: 2.2.8
+controller:
+  tag: 2.2.8
+pilot:
+  tag: 2.2.8
